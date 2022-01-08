@@ -1,6 +1,6 @@
 ***Notice the amount of moves, we only moved when needed by properly using threads and not every 10 milliseconds***
 
-|Case|Grade|Moves|
+|Case|Moves|Grade|
 |---------|---------|---------|
 |0|44|125|
 |1|167|455|
