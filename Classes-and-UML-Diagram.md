@@ -46,5 +46,5 @@ It is responsible for the movement of the nodes, and eating the pokemons.
 
 | Our Unified Modeling Language representation |
 
-*Note*: We have subtracted all the graph and graph algo classes for which the implementation is identical to Ex3.
-You may find that full UML [Here](https://github.com/ShauliTaragin/PokemoneGame#uml)
+*Note*: We have subtracted all the DiGraph and GraphAlgo classes for which the implementation is identical to Ex3.
+You may find that full UML [Here](https://github.com/ShauliTaragin/OOP_Ex3/blob/main/images/z.png#uml)
