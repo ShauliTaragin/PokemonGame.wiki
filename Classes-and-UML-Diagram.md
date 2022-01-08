@@ -42,7 +42,7 @@ It is responsible for the movement of the nodes, and eating the pokemons.
 
 ## UML
 
-![Screenshot](data/poke.png)
+![Screenshot](https://github.com/ShauliTaragin/PokemonGame/data/poke.png)
 
 | Our Unified Modeling Language representation |
 
