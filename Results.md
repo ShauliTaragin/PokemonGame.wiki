@@ -19,4 +19,3 @@
 |14|59|173|
 |15|146|349|
 
-![Alt Text](https://github.com/ShauliTaragin/PokemonGame/blob/main/data/pokemon_gif.gif)
